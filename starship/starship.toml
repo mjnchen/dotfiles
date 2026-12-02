@@ -23,6 +23,9 @@ $java\
 $rust\
 $golang"""
 
+scan_timeout = 100
+command_timeout = 1500
+
 palette = 'catppuccin_mocha'
 # palette = 'dracula'
 # palette = 'gruvbox_dark'
