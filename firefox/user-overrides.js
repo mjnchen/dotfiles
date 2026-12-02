@@ -4,3 +4,6 @@
 //        https://github.com/yokoffing/Betterfox/wiki/Optional-Hardening
 // Example:
 //   user_pref("browser.startup.page", 3); // restore previous session on launch
+
+// Ctrl+Tab cycles in recently-used order, so it skips old tabs that Auto Tab Discard unloaded
+user_pref("browser.ctrlTab.sortByRecentlyUsed", true);

@@ -1,0 +1,6 @@
+{
+  "chrome.storage.local": {
+    "period": 1800,
+    "pinned": true
+  }
+}

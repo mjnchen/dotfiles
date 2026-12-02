@@ -82,7 +82,7 @@ Extensions come from the Firefox add-on store (Zen uses it), so nothing is check
 
 - [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/): steps 3-5 of the Dark Reader section above apply.
 - [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/): blocks YouTube ads.
-- [Auto Tab Discard](https://addons.mozilla.org/en-US/firefox/addon/auto-tab-discard/): unloads idle tabs after a set time. Set the timer in its options.
+- [Auto Tab Discard](https://addons.mozilla.org/en-US/firefox/addon/auto-tab-discard/): unloads idle tabs. Import `firefox/auto-tab-discard-preferences.json` (options → Import): 30-minute timer, pinned tabs protected, everything else default. Import replaces all its settings; re-export after tweaking and overwrite the file.
 - [Bitwarden](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/) and [OneTab](https://addons.mozilla.org/en-US/firefox/addon/onetab/).
 
 Zen already has vertical tabs, workspaces, and split view. Everything else stays at default.
