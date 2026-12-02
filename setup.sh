@@ -113,8 +113,12 @@ chmod +x "$DOTFILES/firefox/betterfox.sh"
 "$DOTFILES/firefox/betterfox.sh"
 
 echo "==> Symlinks: Cursor"
-ln -sf "$DOTFILES/cursor/rules" ~/.cursor/rules
-ln -sf "$DOTFILES/cursor/settings.json" "$HOME/Library/Application Support/Cursor/User/settings.json"
+if [[ -d "$HOME/Library/Application Support/Cursor/User" && -d ~/.cursor ]]; then
+  ln -sf "$DOTFILES/cursor/rules" ~/.cursor/rules
+  ln -sf "$DOTFILES/cursor/settings.json" "$HOME/Library/Application Support/Cursor/User/settings.json"
+else
+  echo "    Cursor not installed — skipping (uninstalled 2026-12-02; see macos/disk-cleanup.md)"
+fi
 
 echo "==> Symlinks: Obsidian"
 # Vault path is machine-specific — set it in ~/.obsidian_vault (see obsidian/obsidian_vault.example)

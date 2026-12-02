@@ -22,10 +22,11 @@ Personal configuration files, managed via symlinks.
 | `firefox/user-overrides.js` | Appended to [Betterfox](https://github.com/yokoffing/Betterfox) `user.js` in the default Firefox profile by `firefox/betterfox.sh` (re-run to update) |
 | `vscode/settings.json` | `~/Library/Application Support/Code/User/settings.json` |
 | `vscode/default_dark.icns` | `/Applications/Visual Studio Code.app/Contents/Resources/Code.icns` |
-| `cursor/rules/` | `~/.cursor/rules` |
+| `cursor/rules/` | `~/.cursor/rules` (Cursor is uninstalled for now — see `macos/disk-cleanup.md`) |
 | `claude/statusline.sh` | `~/.claude/statusline.sh` |
 | `macos/defaults.sh` | macOS system defaults — run manually after fresh install |
 | `macos/cleanup.sh` | macOS cleanup of known-defunct launch agents / login items — safe to re-run |
+| `macos/disk-cleanup.md` | Disk cleanup notes: tools, safe-to-clear caches, what's left to reclaim, Cursor archive |
 | `macos/docker-settings.sh` | Docker Desktop memory/swap limits + Resource Saver — run manually (restarts Docker; needs Full Disk Access) |
 
 ## Setup
