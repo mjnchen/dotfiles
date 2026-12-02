@@ -26,6 +26,7 @@ Personal configuration files, managed via symlinks.
 | `claude/statusline.sh` | `~/.claude/statusline.sh` |
 | `macos/defaults.sh` | macOS system defaults — run manually after fresh install |
 | `macos/cleanup.sh` | macOS cleanup of known-defunct launch agents / login items — safe to re-run |
+| `macos/docker-settings.sh` | Docker Desktop memory/swap limits + Resource Saver — run manually (restarts Docker; needs Full Disk Access) |
 
 ## Setup
 
@@ -86,4 +87,24 @@ Extensions come from the Firefox add-on store (Zen uses it), so nothing is check
 - [Bitwarden](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/) and [OneTab](https://addons.mozilla.org/en-US/firefox/addon/onetab/).
 
 Zen already has vertical tabs, workspaces, and split view. Everything else stays at default.
+
+### Docker: Docker Desktop, not OrbStack
+
+Docker Desktop is the runtime (`DOCKER_HOST` in `zsh/.zshrc`). OrbStack was tested against it on 2026-12-02 and removed. To retry it, the toggle that switched between the two is in commit `5490fa5`.
+
+Test: `make fresh-maya MCP_TOPOLOGY=hub RALPH_RECIPES=1 ENABLE_TENANTS=default` in a separate maya instance (`maya-workspace-4`), run one runtime at a time, both starting from no images and no build cache. Each runtime did a cold run (builds every image) and then a cached run. Docker Desktop had a 15.6 GiB memory cap and OrbStack 8 GiB. One run per runtime.
+
+| | Docker Desktop | OrbStack |
+|---|---|---|
+| Cold run | 740 s | 739 s |
+| Cached run (the everyday case) | **198 s** | **237 s** (+20%) |
+| Container memory (`docker stats` sum) | 3.7 GB | 3.6 GB |
+
+- OrbStack lost its time creating, recreating and removing containers, 2–4× slower: `tenant-stacks` took 15 s vs 71 s, `naisa-services` 31 s vs 64 s, `nuke` 13 s vs 30 s.
+- Postgres I/O was not the cause: the database-heavy steps (`seed-all-enabled-tenants`, `sync-athena-naisa-shared`) were faster on OrbStack.
+- No memory saving: containers used the same memory on both. To use less memory, lower Docker Desktop's limit instead; one default-tenant stack needs about 4 GB.
+
+Docker Desktop settings (Settings → Resources): **14 GiB memory** of the Mac's 24 GB (mock UNC in ws-0 used 5.8 GiB), **2 GB swap**, Resource Saver on, CPUs at 10. No disk cap: a cap only helps when it's below Docker's usage plus the Mac's free space, and that's too tight on this Mac. Free Mac disk space instead. The weekly `docker-prune` LaunchAgent clears the build cache.
+
+`macos/docker-settings.sh` applies the same memory, swap and Resource Saver values on a new Mac. It changes only those keys in `settings-store.json`, restarts Docker Desktop, and needs Full Disk Access for the terminal that runs it.
 
