@@ -27,6 +27,11 @@ install_betterfox() {
     echo "    No $label profile yet — launch $label once, then re-run this script"
     return 0
   fi
+  # macOS can block reading another app's data folder (stat works, open fails)
+  if ! cat "$app_dir/profiles.ini" >/dev/null 2>&1; then
+    echo "    Can't read $label's profiles.ini — grant your terminal Full Disk Access (System Settings → Privacy & Security), then re-run"
+    return 0
+  fi
 
   # installs.ini names the profile each install actually uses;
   # fall back to the Default=1 profile in profiles.ini.
