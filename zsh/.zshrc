@@ -115,5 +115,21 @@ set_terminal_title() {
 precmd_functions+=(set_terminal_title)
 chpwd_functions+=(set_terminal_title)
 
-# Use Docker Desktop as default Docker runtime
-export DOCKER_HOST="unix://$HOME/.docker/run/docker.sock"
+# Docker runtime: Docker Desktop by default. Switch with `docker-use orbstack|desktop`
+# (persists in ~/.docker_runtime for new shells; `docker-use` alone shows the current one).
+docker-use() {
+  local sock
+  case "${1:-}" in
+    desktop)       sock="$HOME/.docker/run/docker.sock" ;;
+    orbstack|orb)  set -- orbstack; sock="$HOME/.orbstack/run/docker.sock" ;;
+    "")            echo "docker runtime: $(cat ~/.docker_runtime 2>/dev/null || echo desktop) (DOCKER_HOST=$DOCKER_HOST)"; return ;;
+    *)             echo "usage: docker-use [desktop|orbstack]"; return 1 ;;
+  esac
+  echo "$1" > ~/.docker_runtime
+  export DOCKER_HOST="unix://$sock"
+  [[ -S "$sock" ]] || echo "note: $1 isn't running yet (no socket at $sock)"
+}
+case "$(cat ~/.docker_runtime 2>/dev/null)" in
+  orbstack) export DOCKER_HOST="unix://$HOME/.orbstack/run/docker.sock" ;;
+  *)        export DOCKER_HOST="unix://$HOME/.docker/run/docker.sock" ;;
+esac
