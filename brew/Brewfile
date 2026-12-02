@@ -1,5 +1,6 @@
 cask "font-maple-mono-nf-cn"
 cask "brave-browser"
+cask "zen"
 cask "maccy"
 cask "ollama-app"
 cask "docker-desktop"

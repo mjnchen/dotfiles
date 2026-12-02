@@ -74,3 +74,16 @@ Browsers stay stock (no theme extensions); eye comfort comes from [Dark Reader](
 5. If a site renders oddly, toggle Dark Reader off for that site from its toolbar popup.
 - **Safari**: no extension needed beyond following macOS.
 
+### Browsers: Zen (manual)
+
+Zen (Firefox-based, installed from the Brewfile) gets the same Betterfox treatment as Firefox: `firefox/betterfox.sh` writes `zen/user.js` from the latest Betterfox release plus `firefox/user-overrides.js` into Zen's default profile (`~/Library/Application Support/zen`). Launch Zen once first, then re-run `./firefox/betterfox.sh`, and restart Zen.
+
+Extensions come from the Firefox add-on store (Zen uses it), so nothing is checked in:
+
+- [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/): steps 3-5 of the Dark Reader section above apply.
+- [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/): blocks YouTube ads.
+- [Auto Tab Discard](https://addons.mozilla.org/en-US/firefox/addon/auto-tab-discard/): unloads idle tabs after a set time. Set the timer in its options.
+- [Bitwarden](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/) and [OneTab](https://addons.mozilla.org/en-US/firefox/addon/onetab/).
+
+Zen already has vertical tabs, workspaces, and split view. Everything else stays at default.
+
