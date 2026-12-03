@@ -6,11 +6,17 @@
 # to the profile.
 #
 # Run by setup.sh. Re-run any time to pick up a new Betterfox release
-# or changed overrides:  ./firefox/betterfox.sh
+# or changed overrides:  ./firefox/betterfox.sh [zen|firefox|both]   (default: both)
 # Prefs apply on the next browser restart.
 set -euo pipefail
 
 DOTFILES="$(cd "$(dirname "$0")/.." && pwd)"
+
+TARGET="${1:-both}"
+case "$TARGET" in
+  zen|firefox|both) ;;
+  *) echo "Usage: $0 [zen|firefox|both]" >&2; exit 1 ;;
+esac
 
 TAG="$(curl -fsSL https://api.github.com/repos/yokoffing/Betterfox/releases/latest \
   | sed -n 's/.*"tag_name": *"\([^"]*\)".*/\1/p')"
@@ -66,5 +72,9 @@ install_betterfox() {
   echo "    Betterfox $TAG ($src) installed to $label profile $profile (restart $label to apply)"
 }
 
-install_betterfox Firefox "$HOME/Library/Application Support/Firefox" user.js
-install_betterfox Zen "$HOME/Library/Application Support/zen" zen/user.js
+if [[ "$TARGET" != zen ]]; then
+  install_betterfox Firefox "$HOME/Library/Application Support/Firefox" user.js
+fi
+if [[ "$TARGET" != firefox ]]; then
+  install_betterfox Zen "$HOME/Library/Application Support/zen" zen/user.js
+fi
