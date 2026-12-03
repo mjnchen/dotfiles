@@ -87,7 +87,12 @@ Extensions come from the Firefox add-on store (Zen uses it), so nothing is check
 - [Auto Tab Discard](https://addons.mozilla.org/en-US/firefox/addon/auto-tab-discard/): unloads idle tabs. Import `firefox/auto-tab-discard-preferences.json` (options → Import): 30-minute timer, pinned tabs protected, everything else default. Import replaces all its settings; re-export after tweaking and overwrite the file.
 - [Bitwarden](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/) and [OneTab](https://addons.mozilla.org/en-US/firefox/addon/onetab/).
 
-Zen already has vertical tabs, workspaces, and split view. Everything else stays at default.
+Zen already has vertical tabs, workspaces, and split view. Everything else stays at default: no mods (Dark Reader handles colors) and default keybindings.
+
+Workspaces and Essentials live in a compressed session file, not in any config, so recreate them by hand (workspace icon → Edit):
+
+- **Work** and **Personal**: default container, theme color doesn't matter.
+- Essentials: none yet. Add them via right-click on a tab → Add to Essentials, and list them here.
 
 ### Docker: Docker Desktop, not OrbStack
 

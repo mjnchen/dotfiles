@@ -7,3 +7,13 @@
 
 // Ctrl+Tab cycles in recently-used order, so it skips old tabs that Auto Tab Discard unloaded
 user_pref("browser.ctrlTab.sortByRecentlyUsed", true);
+
+// Links from other apps (and page links that target a new window) open as a tab in the current window
+user_pref("browser.link.open_newwindow", 3);
+user_pref("browser.link.open_newwindow.override.external", 3);
+
+// Restore the previous session on launch
+user_pref("browser.startup.page", 3);
+// Confirm before Cmd+Q or closing a window with several tabs
+user_pref("browser.tabs.warnOnClose", true);
+user_pref("browser.warnOnQuitShortcut", true);
