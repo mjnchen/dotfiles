@@ -18,8 +18,8 @@ user_pref("browser.startup.page", 3);
 user_pref("browser.tabs.warnOnClose", true);
 user_pref("browser.warnOnQuitShortcut", true);
 
-// Zen UI: no new-tab button at the top of the sidebar; compact mode off at startup
-user_pref("zen.view.show-newtab-button-top", false);
+// Zen UI: new-tab button at the top of the sidebar; compact mode off at startup
+user_pref("zen.view.show-newtab-button-top", true);
 user_pref("zen.view.compact.enable-at-startup", false);
 
 
