@@ -10,7 +10,7 @@ user_pref("browser.ctrlTab.sortByRecentlyUsed", true);
 
 // Links from other apps (and page links that target a new window) open as a tab in the current window
 user_pref("browser.link.open_newwindow", 3);
-user_pref("browser.link.open_newwindow.override.external", 3);
+user_pref("browser.link.open_newwindow.override.external", 7);
 
 // Restore the previous session on launch
 user_pref("browser.startup.page", 3);
