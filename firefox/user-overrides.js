@@ -21,3 +21,7 @@ user_pref("browser.warnOnQuitShortcut", true);
 // Zen UI: no new-tab button at the top of the sidebar; compact mode off at startup
 user_pref("zen.view.show-newtab-button-top", false);
 user_pref("zen.view.compact.enable-at-startup", false);
+
+
+// Unload background tabs automatically when the system is low on memory
+user_pref("browser.tabs.unloadOnLowMemory", true);
