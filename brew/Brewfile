@@ -6,6 +6,7 @@ cask "ollama-app"
 cask "docker-desktop"
 cask "raycast"
 cask "shottr"
+cask "lunar"
 cask "stats"
 cask "sublime-text"
 
