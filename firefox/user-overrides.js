@@ -25,3 +25,7 @@ user_pref("zen.view.compact.enable-at-startup", false);
 
 // Unload background tabs automatically when the system is low on memory
 user_pref("browser.tabs.unloadOnLowMemory", true);
+
+
+// Turn off Firefox's own DNS-over-HTTPS so lookups go through the system resolver (Cloudflare WARP/Gateway)
+user_pref("network.trr.mode", 5);
