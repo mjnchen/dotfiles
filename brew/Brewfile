@@ -8,6 +8,7 @@ cask "raycast"
 cask "shottr"
 cask "monitorcontrol"
 cask "stats"
+cask "aldente"
 cask "sublime-text"
 
 brew "bat"
