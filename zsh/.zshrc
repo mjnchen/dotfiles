@@ -18,6 +18,12 @@ setopt INTERACTIVE_COMMENTS
 #                                  PLUGINS
 # ==============================================================================
 
+# fzf-tab replaces the zsh completion menu with fzf. Needs compinit first,
+# and must load before widget-wrapping plugins (autosuggestions, syntax-highlighting).
+autoload -Uz compinit && compinit
+zstyle ':completion:*' menu no   # disable zsh's own menu so fzf-tab takes over
+[ -f $(brew --prefix)/share/fzf-tab/fzf-tab.zsh ] && source $(brew --prefix)/share/fzf-tab/fzf-tab.zsh
+
 [ -f $(brew --prefix)/share/zsh-autosuggestions/zsh-autosuggestions.zsh ] && source $(brew --prefix)/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 [ -f $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ] && source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
