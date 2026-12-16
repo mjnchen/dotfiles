@@ -19,5 +19,6 @@
     "makefile.configureOnOpen": true,
     "go.toolsManagement.autoUpdate": true,
     "claudeCode.hideOnboarding": true,
-    "workbench.iconTheme": "vs-seti"
+    "workbench.iconTheme": "vs-seti",
+    "claudeCode.newLook": true
 }
