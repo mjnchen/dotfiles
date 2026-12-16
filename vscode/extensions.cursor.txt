@@ -1,3 +1,4 @@
+antfu.theme-vitesse
 anthropic.claude-code
 anysphere.cursorpyright
 anysphere.remote-ssh
@@ -17,3 +18,4 @@ ms-python.python
 ms-vscode.makefile-tools
 mvllow.rose-pine
 sainnhe.everforest
+teabyii.ayu

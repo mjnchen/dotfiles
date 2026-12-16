@@ -73,6 +73,9 @@ ln -sf "$DOTFILES/codex/hooks.json" ~/.codex/hooks.json
 
 echo "==> Symlinks: Ghostty"
 ln -sf "$DOTFILES/ghostty/config" "$HOME/Library/Application Support/com.mitchellh.ghostty/config"
+# Custom Ghostty themes (e.g. Vitesse Dark, not built in); Ghostty reads ~/.config/ghostty/themes
+mkdir -p "$HOME/.config/ghostty"
+ln -sfn "$DOTFILES/ghostty/themes" "$HOME/.config/ghostty/themes"
 
 echo "==> Symlinks: VS Code"
 ln -sf "$DOTFILES/vscode/settings.json" "$HOME/Library/Application Support/Code/User/settings.json"
@@ -93,6 +96,12 @@ ln -sf "$DOTFILES/sublime/Rosé Pine.sublime-color-scheme" "$SUBLIME_DIR/Package
 ln -sf "$DOTFILES/sublime/Rosé Pine Moon.sublime-color-scheme" "$SUBLIME_DIR/Packages/User/Rosé Pine Moon.sublime-color-scheme"
 # Dracula scheme from dracula/sublime (MIT)
 ln -sf "$DOTFILES/sublime/Dracula.tmTheme" "$SUBLIME_DIR/Packages/User/Dracula.tmTheme"
+# Ayu Dark overrides (blue instead of gold accents), merged onto the ayu package's scheme
+ln -sf "$DOTFILES/sublime/ayu-dark.sublime-color-scheme" "$SUBLIME_DIR/Packages/User/ayu-dark.sublime-color-scheme"
+# Vitesse Dark: no official Sublime package; scheme generated from antfu/vscode-theme-vitesse (MIT)
+ln -sf "$DOTFILES/sublime/Vitesse Dark.sublime-color-scheme" "$SUBLIME_DIR/Packages/User/Vitesse Dark.sublime-color-scheme"
+# TokyoNight Night scheme from folke/tokyonight.nvim extras/sublime (Apache-2.0)
+ln -sf "$DOTFILES/sublime/tokyonight_night.tmTheme" "$SUBLIME_DIR/Packages/User/tokyonight_night.tmTheme"
 # TokyoNight Storm scheme from folke/tokyonight.nvim extras/sublime (Apache-2.0)
 ln -sf "$DOTFILES/sublime/tokyonight_storm.tmTheme" "$SUBLIME_DIR/Packages/User/tokyonight_storm.tmTheme"
 # Everforest Dark scheme built from the sainnhe/everforest palette (MIT)

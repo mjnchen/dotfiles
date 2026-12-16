@@ -1,0 +1,12 @@
+// Overrides merged onto the ayu package's ayu-dark scheme: Ayu blue (#59c2ff)
+// instead of gold for the caret, accent and find highlights; syntax colors unchanged
+{
+	"globals":
+	{
+		"caret": "#59c2ff",
+		"block_caret": "#59c2ff4d",
+		"accent": "#59c2ff",
+		"highlight": "#59c2ff66",
+		"find_highlight": "#59c2ff",
+	},
+}

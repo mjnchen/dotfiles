@@ -27,6 +27,10 @@
     {
       "name": "tokyo-night-storm",
       "source": "./tokyo-night-storm"
+    },
+    {
+      "name": "ayu-dark",
+      "source": "./ayu-dark"
     }
   ]
 }

@@ -61,35 +61,35 @@
 #       - "#c5c9c5"
 
 # # Rose Pine (rose-pine/lazygit, MIT)
-# gui:
-#   theme:
-#     activeBorderColor:
-#       - "#31748f"
-#       - bold
-#     inactiveBorderColor:
-#       - "#6e6a86"
-#     searchingActiveBorderColor:
-#       - "#ebbcba"
-#       - bold
-#     optionsTextColor:
-#       - "#9ccfd8"
-#     selectedLineBgColor:
-#       - "#31748f"
-#     inactiveViewSelectedLineBgColor:
-#       - "#26233a"
-#       - bold
-#     cherryPickedCommitFgColor:
-#       - "#1f1d2e"
-#     cherryPickedCommitBgColor:
-#       - "#ebbcba"
-#     markedBaseCommitFgColor:
-#       - "#9ccfd8"
-#     markedBaseCommitBgColor:
-#       - "#f6c177"
-#     unstagedChangesColor:
-#       - "#eb6f92"
-#     defaultFgColor:
-#       - "#e0def4"
+gui:
+  theme:
+    activeBorderColor:
+      - "#31748f"
+      - bold
+    inactiveBorderColor:
+      - "#6e6a86"
+    searchingActiveBorderColor:
+      - "#ebbcba"
+      - bold
+    optionsTextColor:
+      - "#9ccfd8"
+    selectedLineBgColor:
+      - "#31748f"
+    inactiveViewSelectedLineBgColor:
+      - "#26233a"
+      - bold
+    cherryPickedCommitFgColor:
+      - "#1f1d2e"
+    cherryPickedCommitBgColor:
+      - "#ebbcba"
+    markedBaseCommitFgColor:
+      - "#9ccfd8"
+    markedBaseCommitBgColor:
+      - "#f6c177"
+    unstagedChangesColor:
+      - "#eb6f92"
+    defaultFgColor:
+      - "#e0def4"
 
 # # Rose Pine Moon (rose-pine/lazygit, MIT)
 # gui:
@@ -153,34 +153,122 @@
 #       - "#F8F8F2"
 
 # # Catppuccin Mocha (catppuccin/lazygit, blue accent, MIT)
-gui:
-  theme:
-    activeBorderColor:
-      - "#89b4fa"
-      - bold
-    inactiveBorderColor:
-      - "#a6adc8"
-    searchingActiveBorderColor:
-      - "#f9e2af"
-      - bold
-    optionsTextColor:
-      - "#89b4fa"
-    selectedLineBgColor:
-      - "#313244"
-    inactiveViewSelectedLineBgColor:
-      - bold
-    cherryPickedCommitFgColor:
-      - "#89b4fa"
-    cherryPickedCommitBgColor:
-      - "#45475a"
-    markedBaseCommitFgColor:
-      - "#89b4fa"
-    markedBaseCommitBgColor:
-      - "#f9e2af"
-    unstagedChangesColor:
-      - "#f38ba8"
-    defaultFgColor:
-      - "#cdd6f4"
+# gui:
+#   theme:
+#     activeBorderColor:
+#       - "#89b4fa"
+#       - bold
+#     inactiveBorderColor:
+#       - "#a6adc8"
+#     searchingActiveBorderColor:
+#       - "#f9e2af"
+#       - bold
+#     optionsTextColor:
+#       - "#89b4fa"
+#     selectedLineBgColor:
+#       - "#313244"
+#     inactiveViewSelectedLineBgColor:
+#       - bold
+#     cherryPickedCommitFgColor:
+#       - "#89b4fa"
+#     cherryPickedCommitBgColor:
+#       - "#45475a"
+#     markedBaseCommitFgColor:
+#       - "#89b4fa"
+#     markedBaseCommitBgColor:
+#       - "#f9e2af"
+#     unstagedChangesColor:
+#       - "#f38ba8"
+#     defaultFgColor:
+#       - "#cdd6f4"
+
+# # Ayu Dark (colors from ayu-theme/ayu-colors, MIT)
+# gui:
+#   theme:
+#     activeBorderColor:
+#       - "#e6b450"
+#       - bold
+#     inactiveBorderColor:
+#       - "#565b66"
+#     searchingActiveBorderColor:
+#       - "#ffb454"
+#       - bold
+#     optionsTextColor:
+#       - "#59c2ff"
+#     selectedLineBgColor:
+#       - "#1b212c"
+#     inactiveViewSelectedLineBgColor:
+#       - bold
+#     cherryPickedCommitFgColor:
+#       - "#59c2ff"
+#     cherryPickedCommitBgColor:
+#       - "#2a3040"
+#     markedBaseCommitFgColor:
+#       - "#59c2ff"
+#     markedBaseCommitBgColor:
+#       - "#ffb454"
+#     unstagedChangesColor:
+#       - "#f07178"
+#     defaultFgColor:
+#       - "#bfbdb6"
+
+# # Vitesse Dark (colors from antfu/vscode-theme-vitesse, MIT)
+# gui:
+#   theme:
+#     activeBorderColor:
+#       - "#4d9375"
+#       - bold
+#     inactiveBorderColor:
+#       - "#5c5c5c"
+#     searchingActiveBorderColor:
+#       - "#e6cc77"
+#       - bold
+#     optionsTextColor:
+#       - "#6394bf"
+#     selectedLineBgColor:
+#       - "#222222"
+#     inactiveViewSelectedLineBgColor:
+#       - bold
+#     cherryPickedCommitFgColor:
+#       - "#5eaab5"
+#     cherryPickedCommitBgColor:
+#       - "#2a2a2a"
+#     markedBaseCommitFgColor:
+#       - "#6394bf"
+#     markedBaseCommitBgColor:
+#       - "#e6cc77"
+#     unstagedChangesColor:
+#       - "#cb7676"
+#     defaultFgColor:
+#       - "#dbd7ca"
+
+# # TokyoNight Night (folke/tokyonight.nvim extras/lazygit, Apache-2.0)
+# gui:
+#   theme:
+#     activeBorderColor:
+#       - "#ff9e64"
+#       - bold
+#     inactiveBorderColor:
+#       - "#27a1b9"
+#     searchingActiveBorderColor:
+#       - "#ff9e64"
+#       - bold
+#     optionsTextColor:
+#       - "#7aa2f7"
+#     selectedLineBgColor:
+#       - "#283457"
+#     cherryPickedCommitFgColor:
+#       - "#7aa2f7"
+#     cherryPickedCommitBgColor:
+#       - "#bb9af7"
+#     markedBaseCommitFgColor:
+#       - "#7aa2f7"
+#     markedBaseCommitBgColor:
+#       - "#e0af68"
+#     unstagedChangesColor:
+#       - "#db4b4b"
+#     defaultFgColor:
+#       - "#c0caf5"
 
 # # TokyoNight Storm (folke/tokyonight.nvim extras/lazygit, Apache-2.0)
 # gui:

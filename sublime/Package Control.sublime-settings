@@ -1,6 +1,7 @@
 {
 	"installed_packages":
 	[
+		"ayu",
 		"Catppuccin color schemes",
 		"Icons - Catppuccin",
 		"Package Control",

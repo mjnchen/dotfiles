@@ -3,11 +3,14 @@
 
 simplified_ui true
 on_force_close "detach"
-theme "catppuccin-mocha"
+// theme "tokyo-night-dark"
+// theme "vitesse-dark"
+// theme "ayu-dark"
+// theme "catppuccin-mocha"
 // theme "dracula"
 // theme "kanagawa-dragon"
 // theme "kanagawa-wave"
-// theme "rose-pine"
+theme "rose-pine"
 // theme "rose-pine-moon"
 // theme "tokyo-night-storm"
 // theme "everforest-dark"
@@ -21,6 +24,20 @@ default_layout "compact"
 
 // Kanagawa Dragon (rebelot/kanagawa.nvim); not a Zellij built-in
 themes {
+    // Vitesse Dark (antfu/vscode-theme-vitesse); not a Zellij built-in
+    vitesse-dark {
+        fg "#dbd7ca"
+        bg "#222222"
+        black "#121212"
+        red "#cb7676"
+        green "#4d9375"
+        yellow "#e6cc77"
+        blue "#6394bf"
+        magenta "#d9739f"
+        cyan "#5eaab5"
+        white "#dbd7ca"
+        orange "#d4976c"
+    }
     // TokyoNight Storm (folke/tokyonight.nvim); not a Zellij built-in
     tokyo-night-storm {
         fg "#c0caf5"

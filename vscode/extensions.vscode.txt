@@ -1,3 +1,4 @@
+antfu.theme-vitesse
 anthropic.claude-code
 catppuccin.catppuccin-vsc
 catppuccin.catppuccin-vsc-icons
@@ -15,3 +16,4 @@ ms-python.python
 ms-vscode.makefile-tools
 mvllow.rose-pine
 sainnhe.everforest
+teabyii.ayu

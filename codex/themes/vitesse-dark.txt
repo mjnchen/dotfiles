@@ -1,0 +1,1 @@
+codex-theme-v1:{"codeThemeId":"vercel","theme":{"accent":"#4d9375","accentSource":"custom","contrast":60,"fonts":{"code":"\"SFMono-Medium\"","ui":null,"content":"Arial, sans-serif"},"ink":"#dbd7ca","opaqueWindows":true,"semanticColors":{"diffAdded":"#4d9375","diffRemoved":"#cb7676","skill":"#5eaab5"},"surface":"#121212"},"variant":"dark"}
