@@ -12,6 +12,8 @@
     // "workbench.colorTheme": "Rosé Pine Moon",
     // "workbench.colorTheme": "Kanagawa Dragon",
     // "workbench.colorTheme": "Everforest Dark",
+    // "workbench.colorTheme": "Solarized Dark",
+    // "workbench.colorTheme": "Solarized Light",
     "workbench.preferredHighContrastLightColorTheme": "Catppuccin Mocha",
     "workbench.preferredHighContrastColorTheme": "Catppuccin Mocha",
     "window.autoDetectHighContrast": false,

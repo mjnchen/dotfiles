@@ -5,7 +5,7 @@ description: Switch every app in the dotfiles repo (Ghostty, Starship, Zellij, l
 
 # Theme switch
 
-The user's theme set (dark only): **Catppuccin Mocha, Catppuccin Macchiato, Rosé Pine, Rosé Pine Moon, TokyoNight Night, TokyoNight Storm, Kanagawa Dragon, Dracula Soft.** A theme outside the set: follow "Filling a gap" and add it to the table.
+The user's theme set: **Catppuccin Mocha, Catppuccin Macchiato, Rosé Pine, Rosé Pine Moon, TokyoNight Night, TokyoNight Storm, Kanagawa Dragon, Dracula Soft, Solarized Dark, Solarized Light** (the only light theme; see "Light themes"). A theme outside the set: follow "Filling a gap" and add it to the table.
 
 Repo: `~/Projects/personal/dotfiles` (paths below are relative to it). Most configs keep every theme as a commented-out line; switching = comment out the active line, uncomment the target. Never delete the other options.
 
@@ -48,15 +48,40 @@ Repo: `~/Projects/personal/dotfiles` (paths below are relative to it). Most conf
 | Codex TUI | `catppuccin-mocha` | `catppuccin-macchiato` | `rose-pine` (custom) | **gap** | **gap** | **gap** | **gap** | `dracula` (closest) |
 | Codex app code theme | `catppuccin` | `catppuccin` | `rose-pine` | `rose-pine` | `tokyo-night` | `tokyo-night` | check built-ins | `dracula` |
 
+Solarized (added 2026-12-17; the user used Solarized Dark in the past but found it low-contrast on 2026-11-12, added anyway as a classic):
+
+| | Solarized Dark | Solarized Light |
+|---|---|---|
+| Ghostty | `iTerm2 Solarized Dark` | `iTerm2 Solarized Light` |
+| Starship | `solarized_dark` | `solarized_light` |
+| Zellij | `solarized-dark` | `solarized-light` |
+| lazygit | Solarized Dark block | Solarized Light block |
+| fzf | Solarized Dark line | Solarized Light line |
+| bat | `Solarized (dark)` | `Solarized (light)` |
+| VS Code / Cursor | `Solarized Dark` (built in) | `Solarized Light` (built in) |
+| Sublime | `Packages/Color Scheme - Legacy/Solarized (Dark).tmTheme` | `Packages/Color Scheme - Legacy/Solarized (Light).tmTheme` |
+| Codex TUI | `solarized-dark` | `solarized-light` |
+| Codex app code theme | `solarized-dark` | `solarized-light` (`appearanceLightCodeThemeId`) |
+
+The Codex app has Solarized code themes (user confirmed); the IDs follow its Shiki naming, so check the picker if one doesn't take.
+
 Notes:
 - The Codex app chrome strings live in `codex/themes/<theme>.txt` (`codex-theme-v1:<JSON>`); the same accent/ink/surface go in `~/.codex/config.toml`. Files exist for Mocha, TN Night and TN Storm; build others from the theme's official palette. `codeThemeId` must be a Codex built-in.
 - Codex TUI built-ins (v0.162): base16 variants, catppuccin-frappe/latte/macchiato/mocha, dracula, gruvbox, monokai, one-half, solarized, zenburn and a few others. Anything else is a `.tmTheme` in `~/.codex/themes/<name>.tmTheme`, kept in `codex/themes/` and symlinked by `setup.sh`. `scripts/scheme2tm.py <in.sublime-color-scheme> <out.tmTheme>` converts a Sublime scheme; existing `.tmTheme` files (Sublime TokyoNight) can be symlinked directly. A bad name only shows as a warning (F2 in the TUI), so ask the user to check it.
+
+## Light themes
+
+Solarized Light is the only light theme. Switching to or from it also means:
+- The user may need macOS Appearance set to Light; the Claude app and the Codex app follow it.
+- Claude app: set the **light** Code theme dropdown (`Solarized Light`), not the dark one.
+- Codex app: set `appearanceLightCodeThemeId` and `[desktop.appearanceLightChromeTheme]`, or `appearanceTheme = "light"`.
+- VS Code has `window.autoDetectColorScheme` off, so `workbench.colorTheme` alone decides.
 
 ## User does by hand
 
 Print these with the target's values; they can't be set from files.
 
-- **Claude app** → Settings → Appearance → dark Code theme. Picker values: Mocha/Macchiato → `Catppuccin Mocha` (no Macchiato), Rosé Pine/Moon → `Rosé Pine` (no Moon), TN Night/Storm → `Tokyo Night`, Kanagawa Dragon → no Kanagawa; `Vitesse Dark` was the closest pick before, Dracula Soft → `Dracula Soft`. Mods in `claude/mods/` stay off (user prefers the stock chrome); they override this picker if enabled.
+- **Claude app** → Settings → Appearance → dark Code theme. Picker values: Mocha/Macchiato → `Catppuccin Mocha` (no Macchiato), Rosé Pine/Moon → `Rosé Pine` (no Moon), TN Night/Storm → `Tokyo Night`, Kanagawa Dragon → no Kanagawa; `Vitesse Dark` was the closest pick before, Dracula Soft → `Dracula Soft`, Solarized → `Solarized Dark` / `Solarized Light` (light dropdown). Mods in `claude/mods/` stay off (user prefers the stock chrome); they override this picker if enabled.
 - **Slack** → Preferences → Themes → Custom theme, paste:
   - Rosé Pine: `#191724,#191724,#2a2837,#9ccfd8,#211f2d,#e0def4,#f6c177,#31748f,#191724,#c4a7e7`
   - Rosé Pine Moon: `#232136,#232136,#312f44,#9ccfd8,#2a283d,#e0def4,#f6c177,#3e8fb0,#232136,#c4a7e7`

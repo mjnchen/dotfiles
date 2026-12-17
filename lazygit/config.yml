@@ -353,3 +353,65 @@ gui:
 #       - "#e67e80"
 #     defaultFgColor:
 #       - "#d3c6aa"
+
+# # Solarized Dark (colors from the ethanschoonover.com/solarized palette)
+# gui:
+#   theme:
+#     activeBorderColor:
+#       - "#268bd2"
+#       - bold
+#     inactiveBorderColor:
+#       - "#586e75"
+#     searchingActiveBorderColor:
+#       - "#b58900"
+#       - bold
+#     optionsTextColor:
+#       - "#2aa198"
+#     selectedLineBgColor:
+#       - "#073642"
+#     inactiveViewSelectedLineBgColor:
+#       - "#073642"
+#       - bold
+#     cherryPickedCommitFgColor:
+#       - "#002b36"
+#     cherryPickedCommitBgColor:
+#       - "#2aa198"
+#     markedBaseCommitFgColor:
+#       - "#002b36"
+#     markedBaseCommitBgColor:
+#       - "#b58900"
+#     unstagedChangesColor:
+#       - "#dc322f"
+#     defaultFgColor:
+#       - "#839496"
+
+# # Solarized Light (colors from the ethanschoonover.com/solarized palette)
+# gui:
+#   theme:
+#     activeBorderColor:
+#       - "#268bd2"
+#       - bold
+#     inactiveBorderColor:
+#       - "#93a1a1"
+#     searchingActiveBorderColor:
+#       - "#b58900"
+#       - bold
+#     optionsTextColor:
+#       - "#2aa198"
+#     selectedLineBgColor:
+#       - "#eee8d5"
+#     inactiveViewSelectedLineBgColor:
+#       - "#eee8d5"
+#       - bold
+#     cherryPickedCommitFgColor:
+#       - "#fdf6e3"
+#     cherryPickedCommitBgColor:
+#       - "#2aa198"
+#     markedBaseCommitFgColor:
+#       - "#fdf6e3"
+#     markedBaseCommitBgColor:
+#       - "#b58900"
+#     unstagedChangesColor:
+#       - "#dc322f"
+#     defaultFgColor:
+#       - "#657b83"

@@ -39,6 +39,8 @@ palette = 'rose_pine'
 # palette = 'rose_pine_moon'
 # palette = 'tokyonight_storm'
 # palette = 'everforest_dark'
+# palette = 'solarized_dark'
+# palette = 'solarized_light'
 
 [os]
 disabled = false
@@ -402,3 +404,22 @@ green = "#b8bb26"
 sapphire = "#83a598"
 lavender = "#d3869b"
 crust = "#1d2021"
+
+# Solarized Dark / Light (ethanschoonover.com/solarized), mapped onto the Catppuccin key names used above
+[palettes.solarized_dark]
+red = "#dc322f"
+peach = "#cb4b16"
+yellow = "#b58900"
+green = "#859900"
+sapphire = "#2aa198"
+lavender = "#6c71c4"
+crust = "#002b36"
+
+[palettes.solarized_light]
+red = "#dc322f"
+peach = "#cb4b16"
+yellow = "#b58900"
+green = "#859900"
+sapphire = "#2aa198"
+lavender = "#6c71c4"
+crust = "#fdf6e3"

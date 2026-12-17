@@ -65,6 +65,9 @@ export BAT_THEME="ansi"
 # export BAT_THEME="ansi"
 # Everforest: bat has no Everforest theme; "ansi" uses Ghostty's palette
 # export BAT_THEME="ansi"
+# Solarized Dark / Light (bat built-ins)
+# export BAT_THEME="Solarized (dark)"
+# export BAT_THEME="Solarized (light)"
 # Dracula (dracula/fzf)
 # export FZF_DEFAULT_OPTS="--color=fg:#f8f8f2,bg:#282a36,hl:#bd93f9,fg+:#f8f8f2,bg+:#44475a,hl+:#bd93f9,info:#ffb86c,prompt:#50fa7b,pointer:#ff79c6,marker:#ff79c6,spinner:#ffb86c,header:#6272a4"
 # Gruvbox Dark (colors from the morhetz/gruvbox palette)
@@ -91,6 +94,10 @@ export FZF_DEFAULT_OPTS="--color=fg:#908caa,bg:#191724,hl:#ebbcba,fg+:#e0def4,bg
 # export FZF_DEFAULT_OPTS="--color=fg:#cccac2,bg:#1f2430,hl:#ffcc66,fg+:#cccac2,bg+:#2d3446,hl+:#ffcc66,info:#73d0ff,prompt:#ffad66,pointer:#f28779,marker:#d5ff80,spinner:#95e6cb,header:#707a8c,border:#3a4150,gutter:#1f2430"
 # Everforest Dark (colors from the sainnhe/everforest palette)
 # export FZF_DEFAULT_OPTS="--color=fg:#d3c6aa,bg:#232a2e,hl:#a7c080,fg+:#d3c6aa,bg+:#343f44,hl+:#a7c080,info:#7fbbb3,prompt:#e69875,pointer:#e67e80,marker:#a7c080,spinner:#83c092,header:#859289,border:#475258,gutter:#232a2e"
+# Solarized Dark (colors from the ethanschoonover.com/solarized palette)
+# export FZF_DEFAULT_OPTS="--color=fg:#839496,bg:#002b36,hl:#268bd2,fg+:#93a1a1,bg+:#073642,hl+:#268bd2,info:#b58900,prompt:#859900,pointer:#d33682,marker:#cb4b16,spinner:#2aa198,header:#586e75,border:#073642,gutter:#002b36"
+# Solarized Light (colors from the ethanschoonover.com/solarized palette)
+# export FZF_DEFAULT_OPTS="--color=fg:#657b83,bg:#fdf6e3,hl:#268bd2,fg+:#586e75,bg+:#eee8d5,hl+:#268bd2,info:#b58900,prompt:#859900,pointer:#d33682,marker:#cb4b16,spinner:#2aa198,header:#93a1a1,border:#eee8d5,gutter:#fdf6e3"
 
 # ==============================================================================
 #                                   ALIASES
