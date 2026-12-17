@@ -75,4 +75,5 @@ Print these with the target's values; they can't be set from files.
 ## Gotchas
 
 - `code` on PATH is Cursor's CLI; install VS Code extensions with the VS Code app's own binary. Extension lists: `vscode/extensions.*.txt`.
+- macOS Increase Contrast is on. VS Code has `"window.autoDetectHighContrast": false` so `workbench.colorTheme` wins; without it VS Code shows `workbench.preferredHighContrastColorTheme` instead. Cursor's settings have the same high-contrast lines but no such override.
 - The user dislikes strongly purple palettes and harsh contrast; don't suggest Gruvbox, Everforest or Ayu.
