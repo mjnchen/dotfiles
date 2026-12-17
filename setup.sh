@@ -57,6 +57,7 @@ chmod +x "$DOTFILES/claude/sync.sh"
 bash "$DOTFILES/claude/sync.sh"
 mkdir -p ~/.claude/skills
 ln -sfn "$DOTFILES/claude/skills/ai-daily-news" ~/.claude/skills/ai-daily-news
+ln -sfn "$DOTFILES/claude/skills/theme-switch" ~/.claude/skills/theme-switch
 ln -sfn "$DOTFILES/claude/output-styles" ~/.claude/output-styles
 CLAUDE_PROJECT_DIR="${HOME}/.claude/projects/-Users-mchen-Projects-personal-dotfiles"
 mkdir -p "$CLAUDE_PROJECT_DIR"
@@ -70,6 +71,9 @@ mkdir -p ~/.codex
 ln -sf "$DOTFILES/codex/AGENTS.md" ~/.codex/AGENTS.md
 ln -sf "$DOTFILES/codex/AGENTS.md" ~/AGENTS.md
 ln -sf "$DOTFILES/codex/hooks.json" ~/.codex/hooks.json
+# Rosé Pine syntax theme for the Codex TUI (no built-in); converted from sublime/Rosé Pine.sublime-color-scheme (rose-pine/sublime-text, MIT)
+mkdir -p ~/.codex/themes
+ln -sf "$DOTFILES/codex/themes/rose-pine.tmTheme" ~/.codex/themes/rose-pine.tmTheme
 
 echo "==> Symlinks: Ghostty"
 ln -sf "$DOTFILES/ghostty/config" "$HOME/Library/Application Support/com.mitchellh.ghostty/config"
