@@ -98,6 +98,8 @@ export FZF_DEFAULT_OPTS="--color=fg:#908caa,bg:#191724,hl:#ebbcba,fg+:#e0def4,bg
 # export FZF_DEFAULT_OPTS="--color=fg:#839496,bg:#002b36,hl:#268bd2,fg+:#93a1a1,bg+:#073642,hl+:#268bd2,info:#b58900,prompt:#859900,pointer:#d33682,marker:#cb4b16,spinner:#2aa198,header:#586e75,border:#073642,gutter:#002b36"
 # Solarized Light (colors from the ethanschoonover.com/solarized palette)
 # export FZF_DEFAULT_OPTS="--color=fg:#657b83,bg:#fdf6e3,hl:#268bd2,fg+:#586e75,bg+:#eee8d5,hl+:#268bd2,info:#b58900,prompt:#859900,pointer:#d33682,marker:#cb4b16,spinner:#2aa198,header:#93a1a1,border:#eee8d5,gutter:#fdf6e3"
+# Per-machine theme overrides, not in the repo; sourced here so they win over the lines above
+[[ -f ~/.zshrc.theme ]] && source ~/.zshrc.theme
 
 # ==============================================================================
 #                                   ALIASES

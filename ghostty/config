@@ -70,5 +70,8 @@ theme = Rose Pine
 # theme = iTerm2 Solarized Dark
 # theme = iTerm2 Solarized Light
 
+# Per-machine overrides (e.g. a different theme), not in the repo; skipped if missing
+config-file = ?~/.config/ghostty/local.conf
+
 shell-integration = zsh
 shell-integration-features = no-title

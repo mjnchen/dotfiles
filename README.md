@@ -76,6 +76,15 @@ Browsers stay stock (no theme extensions); eye comfort comes from [Dark Reader](
 5. If a site renders oddly, toggle Dark Reader off for that site from its toolbar popup.
 - **Safari**: no extension needed beyond following macOS.
 
+### A different theme on one machine
+
+The shared configs read optional local files that aren't in the repo, so one machine can differ without blocking `git pull`:
+
+- Ghostty: `~/.config/ghostty/local.conf`, e.g. `theme = Solarized Dark Higher Contrast`.
+- fzf, bat, Starship (`STARSHIP_CONFIG`) and lazygit (`LG_CONFIG_FILE`): set them in `~/.zshrc.theme`.
+
+VS Code and Sublime can't read a second file, so they need a local copy of their settings in place of the symlink; `~/.zshrc.theme` can rebuild it when the repo version changes. To go back to the shared theme, delete both files and re-run `setup.sh`, which restores the symlinks.
+
 ### Browsers: Zen (manual)
 
 Zen (Firefox-based, installed from the Brewfile) gets the same Betterfox treatment as Firefox: `firefox/betterfox.sh` writes `zen/user.js` from the latest Betterfox release plus `firefox/user-overrides.js` into Zen's default profile (`~/Library/Application Support/zen`). Launch Zen once first, then re-run `./firefox/betterfox.sh`, and restart Zen.
