@@ -75,6 +75,7 @@ ln -sf "$DOTFILES/codex/hooks.json" ~/.codex/hooks.json
 mkdir -p ~/.codex/themes
 ln -sf "$DOTFILES/codex/themes/rose-pine.tmTheme" ~/.codex/themes/rose-pine.tmTheme
 ln -sf "$DOTFILES/sublime/tokyonight_storm.tmTheme" ~/.codex/themes/tokyonight-storm.tmTheme
+ln -sf "$DOTFILES/codex/themes/everforest-dark.tmTheme" ~/.codex/themes/everforest-dark.tmTheme
 
 echo "==> Symlinks: Ghostty"
 ln -sf "$DOTFILES/ghostty/config" "$HOME/Library/Application Support/com.mitchellh.ghostty/config"

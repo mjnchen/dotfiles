@@ -83,7 +83,7 @@ export BAT_THEME="ansi"
 # Rose Pine Moon (rose-pine/fzf)
 # export FZF_DEFAULT_OPTS="--color=fg:#908caa,bg:#232136,hl:#ea9a97,fg+:#e0def4,bg+:#393552,hl+:#ea9a97,border:#44415a,header:#3e8fb0,gutter:#232136,spinner:#f6c177,info:#9ccfd8,pointer:#c4a7e7,marker:#eb6f92,prompt:#908caa"
 # TokyoNight Storm (colors from folke/tokyonight.nvim extras/fzf)
-export FZF_DEFAULT_OPTS="--color=bg+:#2e3c64,bg:#1f2335,border:#29a4bd,fg:#c0caf5,gutter:#1f2335,header:#ff9e64,hl+:#2ac3de,hl:#2ac3de,info:#545c7e,marker:#ff007c,pointer:#ff007c,prompt:#2ac3de,query:#c0caf5:regular,scrollbar:#29a4bd,separator:#ff9e64,spinner:#ff007c"
+# export FZF_DEFAULT_OPTS="--color=bg+:#2e3c64,bg:#1f2335,border:#29a4bd,fg:#c0caf5,gutter:#1f2335,header:#ff9e64,hl+:#2ac3de,hl:#2ac3de,info:#545c7e,marker:#ff007c,pointer:#ff007c,prompt:#2ac3de,query:#c0caf5:regular,scrollbar:#29a4bd,separator:#ff9e64,spinner:#ff007c"
 # TokyoNight Night (colors from folke/tokyonight.nvim extras/fzf)
 # export FZF_DEFAULT_OPTS="--color=bg+:#283457,bg:#16161e,border:#27a1b9,fg:#c0caf5,gutter:#16161e,header:#ff9e64,hl+:#2ac3de,hl:#2ac3de,info:#545c7e,marker:#ff007c,pointer:#ff007c,prompt:#2ac3de,query:#c0caf5:regular,scrollbar:#27a1b9,separator:#ff9e64,spinner:#ff007c"
 # Vitesse Dark (colors from antfu/vscode-theme-vitesse)
@@ -93,7 +93,7 @@ export FZF_DEFAULT_OPTS="--color=bg+:#2e3c64,bg:#1f2335,border:#29a4bd,fg:#c0caf
 # Ayu Mirage (colors from the ayu-theme/ayu-colors mirage palette)
 # export FZF_DEFAULT_OPTS="--color=fg:#cccac2,bg:#1f2430,hl:#ffcc66,fg+:#cccac2,bg+:#2d3446,hl+:#ffcc66,info:#73d0ff,prompt:#ffad66,pointer:#f28779,marker:#d5ff80,spinner:#95e6cb,header:#707a8c,border:#3a4150,gutter:#1f2430"
 # Everforest Dark (colors from the sainnhe/everforest palette)
-# export FZF_DEFAULT_OPTS="--color=fg:#d3c6aa,bg:#232a2e,hl:#a7c080,fg+:#d3c6aa,bg+:#343f44,hl+:#a7c080,info:#7fbbb3,prompt:#e69875,pointer:#e67e80,marker:#a7c080,spinner:#83c092,header:#859289,border:#475258,gutter:#232a2e"
+export FZF_DEFAULT_OPTS="--color=fg:#d3c6aa,bg:#232a2e,hl:#a7c080,fg+:#d3c6aa,bg+:#343f44,hl+:#a7c080,info:#7fbbb3,prompt:#e69875,pointer:#e67e80,marker:#a7c080,spinner:#83c092,header:#859289,border:#475258,gutter:#232a2e"
 # Solarized Dark (colors from the ethanschoonover.com/solarized palette)
 # export FZF_DEFAULT_OPTS="--color=fg:#839496,bg:#002b36,hl:#268bd2,fg+:#93a1a1,bg+:#073642,hl+:#268bd2,info:#b58900,prompt:#859900,pointer:#d33682,marker:#cb4b16,spinner:#2aa198,header:#586e75,border:#073642,gutter:#002b36"
 # Solarized Light (colors from the ethanschoonover.com/solarized palette)

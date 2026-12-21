@@ -271,32 +271,32 @@
 #       - "#c0caf5"
 
 # # TokyoNight Storm (folke/tokyonight.nvim extras/lazygit, Apache-2.0)
-gui:
-  theme:
-    activeBorderColor:
-      - "#ff9e64"
-      - bold
-    inactiveBorderColor:
-      - "#29a4bd"
-    searchingActiveBorderColor:
-      - "#ff9e64"
-      - bold
-    optionsTextColor:
-      - "#7aa2f7"
-    selectedLineBgColor:
-      - "#2e3c64"
-    cherryPickedCommitFgColor:
-      - "#7aa2f7"
-    cherryPickedCommitBgColor:
-      - "#bb9af7"
-    markedBaseCommitFgColor:
-      - "#7aa2f7"
-    markedBaseCommitBgColor:
-      - "#e0af68"
-    unstagedChangesColor:
-      - "#db4b4b"
-    defaultFgColor:
-      - "#c0caf5"
+# gui:
+#   theme:
+#     activeBorderColor:
+#       - "#ff9e64"
+#       - bold
+#     inactiveBorderColor:
+#       - "#29a4bd"
+#     searchingActiveBorderColor:
+#       - "#ff9e64"
+#       - bold
+#     optionsTextColor:
+#       - "#7aa2f7"
+#     selectedLineBgColor:
+#       - "#2e3c64"
+#     cherryPickedCommitFgColor:
+#       - "#7aa2f7"
+#     cherryPickedCommitBgColor:
+#       - "#bb9af7"
+#     markedBaseCommitFgColor:
+#       - "#7aa2f7"
+#     markedBaseCommitBgColor:
+#       - "#e0af68"
+#     unstagedChangesColor:
+#       - "#db4b4b"
+#     defaultFgColor:
+#       - "#c0caf5"
 
 # # Gruvbox Dark (colors from the morhetz/gruvbox palette)
 # gui:
@@ -327,32 +327,32 @@ gui:
 #       - "#ebdbb2"
 
 # # Everforest Dark (colors from the sainnhe/everforest palette)
-# gui:
-#   theme:
-#     activeBorderColor:
-#       - "#a7c080"
-#       - bold
-#     inactiveBorderColor:
-#       - "#859289"
-#     searchingActiveBorderColor:
-#       - "#dbbc7f"
-#       - bold
-#     optionsTextColor:
-#       - "#7fbbb3"
-#     selectedLineBgColor:
-#       - "#3d484d"
-#     cherryPickedCommitFgColor:
-#       - "#2d353b"
-#     cherryPickedCommitBgColor:
-#       - "#83c092"
-#     markedBaseCommitFgColor:
-#       - "#2d353b"
-#     markedBaseCommitBgColor:
-#       - "#dbbc7f"
-#     unstagedChangesColor:
-#       - "#e67e80"
-#     defaultFgColor:
-#       - "#d3c6aa"
+gui:
+  theme:
+    activeBorderColor:
+      - "#a7c080"
+      - bold
+    inactiveBorderColor:
+      - "#859289"
+    searchingActiveBorderColor:
+      - "#dbbc7f"
+      - bold
+    optionsTextColor:
+      - "#7fbbb3"
+    selectedLineBgColor:
+      - "#3d484d"
+    cherryPickedCommitFgColor:
+      - "#2d353b"
+    cherryPickedCommitBgColor:
+      - "#83c092"
+    markedBaseCommitFgColor:
+      - "#2d353b"
+    markedBaseCommitBgColor:
+      - "#dbbc7f"
+    unstagedChangesColor:
+      - "#e67e80"
+    defaultFgColor:
+      - "#d3c6aa"
 
 # # Solarized Dark (colors from the ethanschoonover.com/solarized palette)
 # gui:

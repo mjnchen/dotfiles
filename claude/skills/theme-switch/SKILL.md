@@ -63,6 +63,22 @@ Solarized (added 2026-12-17; the user used Solarized Dark in the past but found 
 | Codex TUI | `solarized-dark` | `solarized-light` |
 | Codex app code theme | `solarized-dark` | `solarized-light` (`appearanceLightCodeThemeId`) |
 
+Everforest Dark Medium (added 2026-12-21; tried and dropped 2026-11-24 as too muted at Medium, picked again 2026-12-21):
+
+| App | Everforest Dark Medium |
+|---|---|
+| Ghostty | `Everforest Dark Med` (`Everforest Dark Hard` also built in) |
+| Starship | `everforest_dark` |
+| Zellij | `everforest-dark` (custom block) |
+| lazygit | Everforest Dark block |
+| fzf | Everforest Dark line |
+| bat | `ansi` |
+| VS Code / Cursor | `Everforest Dark` (ext `sainnhe.everforest`) |
+| Sublime | `Everforest Dark.sublime-color-scheme` |
+| Codex TUI | `everforest-dark` (custom: `codex/themes/everforest-dark.tmTheme`, converted from the Sublime scheme) |
+| Codex app | code theme `everforest`; chrome from `codex/themes/everforest-dark.txt` |
+| Claude app | mod `everforest-dark@dotfiles` (picker has no Everforest) |
+
 The Codex app has Solarized code themes (user confirmed); the IDs follow its Shiki naming, so check the picker if one doesn't take.
 
 Notes:
@@ -81,7 +97,7 @@ Solarized Light is the only light theme. Switching to or from it also means:
 
 Print these with the target's values; they can't be set from files.
 
-- **Claude app** → Settings → Appearance → dark Code theme. Picker values: Mocha/Macchiato → `Catppuccin Mocha` (no Macchiato), Rosé Pine/Moon → `Rosé Pine` (no Moon), TN Night/Storm → `Tokyo Night`, Kanagawa Dragon → no Kanagawa; `Vitesse Dark` was the closest pick before, Dracula Soft → `Dracula Soft`, Solarized → `Solarized Dark` / `Solarized Light` (light dropdown). Mods in `claude/mods/` stay off (user prefers the stock chrome); they override this picker if enabled. Exception: `tokyo-night-storm@dotfiles` is enabled since 2026-12-21 (user wanted the app chrome in Storm); when switching away from TokyoNight Storm, run `claude plugin disable tokyo-night-storm@dotfiles`.
+- **Claude app** → Settings → Appearance → dark Code theme. Picker values: Mocha/Macchiato → `Catppuccin Mocha` (no Macchiato), Rosé Pine/Moon → `Rosé Pine` (no Moon), TN Night/Storm → `Tokyo Night`, Kanagawa Dragon → no Kanagawa; `Vitesse Dark` was the closest pick before, Dracula Soft → `Dracula Soft`, Solarized → `Solarized Dark` / `Solarized Light` (light dropdown). Mods in `claude/mods/` stay off (user prefers the stock chrome); they override this picker if enabled. Exception (2026-12-21): the user now wants the app chrome to follow the theme, so the active theme's mod is enabled (currently `everforest-dark@dotfiles`). When switching, `claude plugin disable` the old mod and `claude plugin enable` the new one (if it exists), then the app repaints on its next in-app session start.
 - **Slack** → Preferences → Themes → Custom theme, paste:
   - Rosé Pine: `#191724,#191724,#2a2837,#9ccfd8,#211f2d,#e0def4,#f6c177,#31748f,#191724,#c4a7e7`
   - Rosé Pine Moon: `#232136,#232136,#312f44,#9ccfd8,#2a283d,#e0def4,#f6c177,#3e8fb0,#232136,#c4a7e7`
