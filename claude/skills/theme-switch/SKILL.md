@@ -45,7 +45,7 @@ Repo: `~/Projects/personal/dotfiles` (paths below are relative to it). Most conf
 | bat | `Catppuccin Mocha` | `Catppuccin Macchiato` | `ansi` | `ansi` | `ansi` | `ansi` | `ansi` | `Dracula` |
 | VS Code / Cursor | `Catppuccin Mocha` | `Catppuccin Macchiato` | `Rosé Pine` | `Rosé Pine Moon` | `Tokyo Night` | `Tokyo Night Storm` | `Kanagawa Dragon` | `Dracula Theme Soft` |
 | Sublime | `Catppuccin Mocha.sublime-color-scheme` | `Catppuccin Macchiato.sublime-color-scheme` | `Rosé Pine.sublime-color-scheme` | `Rosé Pine Moon.sublime-color-scheme` | `Packages/User/tokyonight_night.tmTheme` | `Packages/User/tokyonight_storm.tmTheme` | `Kanagawa Dragon.sublime-color-scheme` | **gap** (`Packages/User/Dracula.tmTheme` fallback) |
-| Codex TUI | `catppuccin-mocha` | `catppuccin-macchiato` | `rose-pine` (custom) | **gap** | **gap** | **gap** | **gap** | `dracula` (closest) |
+| Codex TUI | `catppuccin-mocha` | `catppuccin-macchiato` | `rose-pine` (custom) | **gap** | **gap** | `tokyonight-storm` (custom: symlink of `sublime/tokyonight_storm.tmTheme`) | **gap** | `dracula` (closest) |
 | Codex app code theme | `catppuccin` | `catppuccin` | `rose-pine` | `rose-pine` | `tokyo-night` | `tokyo-night` | check built-ins | `dracula` |
 
 Solarized (added 2026-12-17; the user used Solarized Dark in the past but found it low-contrast on 2026-11-12, added anyway as a classic):
@@ -81,7 +81,7 @@ Solarized Light is the only light theme. Switching to or from it also means:
 
 Print these with the target's values; they can't be set from files.
 
-- **Claude app** → Settings → Appearance → dark Code theme. Picker values: Mocha/Macchiato → `Catppuccin Mocha` (no Macchiato), Rosé Pine/Moon → `Rosé Pine` (no Moon), TN Night/Storm → `Tokyo Night`, Kanagawa Dragon → no Kanagawa; `Vitesse Dark` was the closest pick before, Dracula Soft → `Dracula Soft`, Solarized → `Solarized Dark` / `Solarized Light` (light dropdown). Mods in `claude/mods/` stay off (user prefers the stock chrome); they override this picker if enabled.
+- **Claude app** → Settings → Appearance → dark Code theme. Picker values: Mocha/Macchiato → `Catppuccin Mocha` (no Macchiato), Rosé Pine/Moon → `Rosé Pine` (no Moon), TN Night/Storm → `Tokyo Night`, Kanagawa Dragon → no Kanagawa; `Vitesse Dark` was the closest pick before, Dracula Soft → `Dracula Soft`, Solarized → `Solarized Dark` / `Solarized Light` (light dropdown). Mods in `claude/mods/` stay off (user prefers the stock chrome); they override this picker if enabled. Exception: `tokyo-night-storm@dotfiles` is enabled since 2026-12-21 (user wanted the app chrome in Storm); when switching away from TokyoNight Storm, run `claude plugin disable tokyo-night-storm@dotfiles`.
 - **Slack** → Preferences → Themes → Custom theme, paste:
   - Rosé Pine: `#191724,#191724,#2a2837,#9ccfd8,#211f2d,#e0def4,#f6c177,#31748f,#191724,#c4a7e7`
   - Rosé Pine Moon: `#232136,#232136,#312f44,#9ccfd8,#2a283d,#e0def4,#f6c177,#3e8fb0,#232136,#c4a7e7`

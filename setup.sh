@@ -74,6 +74,7 @@ ln -sf "$DOTFILES/codex/hooks.json" ~/.codex/hooks.json
 # Rosé Pine syntax theme for the Codex TUI (no built-in); converted from sublime/Rosé Pine.sublime-color-scheme (rose-pine/sublime-text, MIT)
 mkdir -p ~/.codex/themes
 ln -sf "$DOTFILES/codex/themes/rose-pine.tmTheme" ~/.codex/themes/rose-pine.tmTheme
+ln -sf "$DOTFILES/sublime/tokyonight_storm.tmTheme" ~/.codex/themes/tokyonight-storm.tmTheme
 
 echo "==> Symlinks: Ghostty"
 ln -sf "$DOTFILES/ghostty/config" "$HOME/Library/Application Support/com.mitchellh.ghostty/config"
