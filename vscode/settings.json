@@ -12,6 +12,7 @@
     // "workbench.colorTheme": "Rosé Pine Moon",
     // "workbench.colorTheme": "Kanagawa Dragon",
     "workbench.colorTheme": "Everforest Dark",
+    "workbench.iconTheme": "symbols",
     // "workbench.colorTheme": "Solarized Dark",
     // "workbench.colorTheme": "Solarized Light",
     "workbench.preferredHighContrastLightColorTheme": "Catppuccin Mocha",
@@ -22,6 +23,6 @@
     "makefile.configureOnOpen": true,
     "go.toolsManagement.autoUpdate": true,
     "claudeCode.hideOnboarding": true,
-    "workbench.iconTheme": "vs-seti",
-    "claudeCode.newLook": true
+    "claudeCode.newLook": true,
+    "workbench.iconTheme": "symbols"
 }
