@@ -61,35 +61,35 @@
 #       - "#c5c9c5"
 
 # # Rose Pine (rose-pine/lazygit, MIT)
-# gui:
-#   theme:
-#     activeBorderColor:
-#       - "#31748f"
-#       - bold
-#     inactiveBorderColor:
-#       - "#6e6a86"
-#     searchingActiveBorderColor:
-#       - "#ebbcba"
-#       - bold
-#     optionsTextColor:
-#       - "#9ccfd8"
-#     selectedLineBgColor:
-#       - "#31748f"
-#     inactiveViewSelectedLineBgColor:
-#       - "#26233a"
-#       - bold
-#     cherryPickedCommitFgColor:
-#       - "#1f1d2e"
-#     cherryPickedCommitBgColor:
-#       - "#ebbcba"
-#     markedBaseCommitFgColor:
-#       - "#9ccfd8"
-#     markedBaseCommitBgColor:
-#       - "#f6c177"
-#     unstagedChangesColor:
-#       - "#eb6f92"
-#     defaultFgColor:
-#       - "#e0def4"
+gui:
+  theme:
+    activeBorderColor:
+      - "#31748f"
+      - bold
+    inactiveBorderColor:
+      - "#6e6a86"
+    searchingActiveBorderColor:
+      - "#ebbcba"
+      - bold
+    optionsTextColor:
+      - "#9ccfd8"
+    selectedLineBgColor:
+      - "#31748f"
+    inactiveViewSelectedLineBgColor:
+      - "#26233a"
+      - bold
+    cherryPickedCommitFgColor:
+      - "#1f1d2e"
+    cherryPickedCommitBgColor:
+      - "#ebbcba"
+    markedBaseCommitFgColor:
+      - "#9ccfd8"
+    markedBaseCommitBgColor:
+      - "#f6c177"
+    unstagedChangesColor:
+      - "#eb6f92"
+    defaultFgColor:
+      - "#e0def4"
 
 # # Rose Pine Moon (rose-pine/lazygit, MIT)
 # gui:
@@ -327,32 +327,32 @@
 #       - "#ebdbb2"
 
 # # Everforest Dark (colors from the sainnhe/everforest palette)
-gui:
-  theme:
-    activeBorderColor:
-      - "#a7c080"
-      - bold
-    inactiveBorderColor:
-      - "#859289"
-    searchingActiveBorderColor:
-      - "#dbbc7f"
-      - bold
-    optionsTextColor:
-      - "#7fbbb3"
-    selectedLineBgColor:
-      - "#3d484d"
-    cherryPickedCommitFgColor:
-      - "#2d353b"
-    cherryPickedCommitBgColor:
-      - "#83c092"
-    markedBaseCommitFgColor:
-      - "#2d353b"
-    markedBaseCommitBgColor:
-      - "#dbbc7f"
-    unstagedChangesColor:
-      - "#e67e80"
-    defaultFgColor:
-      - "#d3c6aa"
+# gui:
+#   theme:
+#     activeBorderColor:
+#       - "#a7c080"
+#       - bold
+#     inactiveBorderColor:
+#       - "#859289"
+#     searchingActiveBorderColor:
+#       - "#dbbc7f"
+#       - bold
+#     optionsTextColor:
+#       - "#7fbbb3"
+#     selectedLineBgColor:
+#       - "#3d484d"
+#     cherryPickedCommitFgColor:
+#       - "#2d353b"
+#     cherryPickedCommitBgColor:
+#       - "#83c092"
+#     markedBaseCommitFgColor:
+#       - "#2d353b"
+#     markedBaseCommitBgColor:
+#       - "#dbbc7f"
+#     unstagedChangesColor:
+#       - "#e67e80"
+#     defaultFgColor:
+#       - "#d3c6aa"
 
 # # Solarized Dark (colors from the ethanschoonover.com/solarized palette)
 # gui:

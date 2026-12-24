@@ -79,7 +79,7 @@ export BAT_THEME="ansi"
 # Kanagawa Wave
 # export FZF_DEFAULT_OPTS="--color=bg+:#2a2a37,bg:#1f1f28,spinner:#7aa89f,hl:#e46876,fg:#dcd7ba,header:#e46876,info:#957fb8,pointer:#c8c093,marker:#7aa89f,fg+:#dcd7ba,prompt:#957fb8,hl+:#ff5d62,border:#54546d"
 # Rose Pine (rose-pine/fzf)
-# export FZF_DEFAULT_OPTS="--color=fg:#908caa,bg:#191724,hl:#ebbcba,fg+:#e0def4,bg+:#26233a,hl+:#ebbcba,border:#403d52,header:#31748f,gutter:#191724,spinner:#f6c177,info:#9ccfd8,pointer:#c4a7e7,marker:#eb6f92,prompt:#908caa"
+export FZF_DEFAULT_OPTS="--color=fg:#908caa,bg:#191724,hl:#ebbcba,fg+:#e0def4,bg+:#26233a,hl+:#ebbcba,border:#403d52,header:#31748f,gutter:#191724,spinner:#f6c177,info:#9ccfd8,pointer:#c4a7e7,marker:#eb6f92,prompt:#908caa"
 # Rose Pine Moon (rose-pine/fzf)
 # export FZF_DEFAULT_OPTS="--color=fg:#908caa,bg:#232136,hl:#ea9a97,fg+:#e0def4,bg+:#393552,hl+:#ea9a97,border:#44415a,header:#3e8fb0,gutter:#232136,spinner:#f6c177,info:#9ccfd8,pointer:#c4a7e7,marker:#eb6f92,prompt:#908caa"
 # TokyoNight Storm (colors from folke/tokyonight.nvim extras/fzf)
@@ -93,7 +93,7 @@ export BAT_THEME="ansi"
 # Ayu Mirage (colors from the ayu-theme/ayu-colors mirage palette)
 # export FZF_DEFAULT_OPTS="--color=fg:#cccac2,bg:#1f2430,hl:#ffcc66,fg+:#cccac2,bg+:#2d3446,hl+:#ffcc66,info:#73d0ff,prompt:#ffad66,pointer:#f28779,marker:#d5ff80,spinner:#95e6cb,header:#707a8c,border:#3a4150,gutter:#1f2430"
 # Everforest Dark (colors from the sainnhe/everforest palette)
-export FZF_DEFAULT_OPTS="--color=fg:#d3c6aa,bg:#232a2e,hl:#a7c080,fg+:#d3c6aa,bg+:#343f44,hl+:#a7c080,info:#7fbbb3,prompt:#e69875,pointer:#e67e80,marker:#a7c080,spinner:#83c092,header:#859289,border:#475258,gutter:#232a2e"
+# export FZF_DEFAULT_OPTS="--color=fg:#d3c6aa,bg:#232a2e,hl:#a7c080,fg+:#d3c6aa,bg+:#343f44,hl+:#a7c080,info:#7fbbb3,prompt:#e69875,pointer:#e67e80,marker:#a7c080,spinner:#83c092,header:#859289,border:#475258,gutter:#232a2e"
 # Solarized Dark (colors from the ethanschoonover.com/solarized palette)
 # export FZF_DEFAULT_OPTS="--color=fg:#839496,bg:#002b36,hl:#268bd2,fg+:#93a1a1,bg+:#073642,hl+:#268bd2,info:#b58900,prompt:#859900,pointer:#d33682,marker:#cb4b16,spinner:#2aa198,header:#586e75,border:#073642,gutter:#002b36"
 # Solarized Light (colors from the ethanschoonover.com/solarized palette)
