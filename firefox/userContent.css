@@ -1,0 +1,24 @@
+/* Installed by firefox/user-content.sh from dotfiles */
+
+/* Print images opened in their own tab centred on the page, like Chromium does.
+   They keep their normal size; only images too big for the page are shrunk.
+   The :has() check limits this to the browser's built-in image viewer. */
+@media print {
+  html:has(> head > link[href="resource://content-accessible/TopLevelImageDocument.css"]) {
+    &, & > body {
+      height: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    & > body > img {
+      display: block !important;
+      position: absolute !important;
+      inset: 0 !important;
+      margin: auto !important;
+      width: auto !important;
+      height: auto !important;
+      max-width: 100% !important;
+      max-height: 100% !important;
+    }
+  }
+}

@@ -127,6 +127,10 @@ echo "==> Firefox: Betterfox user.js + firefox/user-overrides.js"
 chmod +x "$DOTFILES/firefox/betterfox.sh"
 "$DOTFILES/firefox/betterfox.sh"
 
+echo "==> Firefox: personal page styles (firefox/userContent.css)"
+chmod +x "$DOTFILES/firefox/user-content.sh"
+"$DOTFILES/firefox/user-content.sh"
+
 echo "==> Symlinks: Cursor"
 if [[ -d "$HOME/Library/Application Support/Cursor/User" && -d ~/.cursor ]]; then
   ln -sf "$DOTFILES/cursor/rules" ~/.cursor/rules

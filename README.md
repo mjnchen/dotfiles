@@ -20,6 +20,7 @@ Personal configuration files, managed via symlinks.
 | `ghostty/config` | `~/Library/Application Support/com.mitchellh.ghostty/config` |
 | `sublime/Preferences.sublime-settings` | `~/Library/Application Support/Sublime Text/Packages/User/Preferences.sublime-settings` |
 | `firefox/user-overrides.js` | Appended to [Betterfox](https://github.com/yokoffing/Betterfox) `user.js` in the default Firefox profile by `firefox/betterfox.sh` (re-run to update) |
+| `firefox/userContent.css` | `chrome/userContent.css` in the default Firefox and Zen profiles, copied by `firefox/user-content.sh`; prints images opened in their own tab centered on the page at normal size, like Chromium. To turn it off on one machine, `export CENTER_PRINTED_IMAGES=0` in its `~/.zshrc.personal` or `~/.zshrc.work`, then re-run the script |
 | `vscode/settings.json` | `~/Library/Application Support/Code/User/settings.json` |
 | `vscode/default_dark.icns` | `/Applications/Visual Studio Code.app/Contents/Resources/Code.icns` |
 | `cursor/rules/` | `~/.cursor/rules` (Cursor is uninstalled for now — see `macos/disk-cleanup.md`) |
